@@ -14,6 +14,22 @@
 - Pack de Noël : 15 coloriages de Noël par numéros (5 dessins en 3 niveaux, de 2 à 8 ans), 4,90 €. Le sapin de Noël est gratuit en 3 niveaux : https://lespetitsnumeros.fr/pdf/coloriages-noel-gratuits.pdf
 - Outil gratuit en ligne : transformer une photo en coloriage par numéros, au niveau de l'âge, directement dans le navigateur.
 
+## Coloriages magiques gratuits pour l’école (PDF, 5 fiches + corrigé chacun)
+- Additions jusqu’à 10 (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cp-addition.pdf
+- Soustractions jusqu’à 10 (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cp-soustraction.pdf
+- Les nombres écrits en lettres (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cp-nombres-en-lettres.pdf
+- Lettres minuscules (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-lettres-minuscules.pdf
+- Additions jusqu’à 20 (CE1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-ce1-addition.pdf
+- Soustractions jusqu’à 20 (CE1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-ce1-soustraction.pdf
+- Table de 2 (CE1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-2.pdf
+- Table de 3 (CE1-CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-3.pdf
+- Table de 4 (CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-4.pdf
+- Table de 5 (CE1-CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-5.pdf
+- Tables de 2 à 5 mélangées (CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-tables-2-a-5.pdf
+- Tables de 6 à 9 mélangées (CE2-CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-tables-6-a-9.pdf
+- Lettres capitales (Maternelle (MS-GS)) : https://lespetitsnumeros.fr/pdf/coloriage-magique-lettres-capitales.pdf
+- Compter jusqu’à 6 avec le dé (Maternelle (MS-GS)) : https://lespetitsnumeros.fr/pdf/coloriage-magique-constellations-de.pdf
+
 ## Infos pratiques
 - Les crayons ne sont pas fournis : chaque numéro correspond à une couleur courante, indiquée en bas de chaque page.
 - Impression autorisée pour un usage personnel, familial ou en classe.
@@ -26,6 +42,16 @@
 - [Coloriage par numéros 6-8 ans](https://lespetitsnumeros.fr/coloriage-par-numeros-6-8-ans/)
 - [Coloriages par numéros gratuits](https://lespetitsnumeros.fr/coloriages-par-numeros-gratuits/)
 - [Coloriage magique de Noël](https://lespetitsnumeros.fr/coloriage-magique-noel/)
+- [Coloriage magique CP](https://lespetitsnumeros.fr/coloriage-magique-cp/)
+- [Coloriage magique CE1](https://lespetitsnumeros.fr/coloriage-magique-ce1/)
+- [Coloriage magique CE2](https://lespetitsnumeros.fr/coloriage-magique-ce2/)
+- [Coloriage magique addition](https://lespetitsnumeros.fr/coloriage-magique-addition/)
+- [Coloriage magique soustraction](https://lespetitsnumeros.fr/coloriage-magique-soustraction/)
+- [Coloriage magique multiplication](https://lespetitsnumeros.fr/coloriage-magique-multiplication/)
+- [Tables de multiplication](https://lespetitsnumeros.fr/coloriage-magique-table-de-multiplication/)
+- [Coloriage magique lettres](https://lespetitsnumeros.fr/coloriage-magique-lettres/)
+- [Coloriage magique maternelle](https://lespetitsnumeros.fr/coloriage-magique-maternelle/)
+- [Coloriage magique à imprimer](https://lespetitsnumeros.fr/coloriage-magique-a-imprimer/)
 - [Coloriage magique petite section](https://lespetitsnumeros.fr/coloriage-magique-petite-section/)
 - [Coloriage magique moyenne section](https://lespetitsnumeros.fr/coloriage-magique-moyenne-section/)
 - [Coloriage magique grande section](https://lespetitsnumeros.fr/coloriage-magique-grande-section/)
