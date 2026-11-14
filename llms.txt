@@ -14,7 +14,7 @@
 - Pack de Noël : 15 coloriages de Noël par numéros (5 dessins en 3 niveaux, de 2 à 8 ans), 4,90 €. Le sapin de Noël est gratuit en 3 niveaux : https://lespetitsnumeros.fr/pdf/coloriages-noel-gratuits.pdf
 - Outil gratuit en ligne : transformer une photo en coloriage par numéros, au niveau de l'âge, directement dans le navigateur.
 
-## Coloriages magiques gratuits pour l’école (PDF, 5 fiches + corrigé chacun)
+## Coloriages magiques gratuits (PDF avec corrigé)
 - Additions jusqu’à 10 (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cp-addition.pdf
 - Soustractions jusqu’à 10 (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cp-soustraction.pdf
 - Les nombres écrits en lettres (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cp-nombres-en-lettres.pdf
@@ -25,10 +25,40 @@
 - Table de 3 (CE1-CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-3.pdf
 - Table de 4 (CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-4.pdf
 - Table de 5 (CE1-CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-5.pdf
+- Table de 6 (CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-6.pdf
+- Table de 7 (CE2-CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-7.pdf
+- Table de 8 (CE2-CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-8.pdf
+- Table de 9 (CE2-CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-table-de-9.pdf
 - Tables de 2 à 5 mélangées (CE2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-tables-2-a-5.pdf
 - Tables de 6 à 9 mélangées (CE2-CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-tables-6-a-9.pdf
 - Lettres capitales (Maternelle (MS-GS)) : https://lespetitsnumeros.fr/pdf/coloriage-magique-lettres-capitales.pdf
 - Compter jusqu’à 6 avec le dé (Maternelle (MS-GS)) : https://lespetitsnumeros.fr/pdf/coloriage-magique-constellations-de.pdf
+- Multiplications à deux chiffres (CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cm1-multiplication.pdf
+- Divisions simples (CE2-CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-division.pdf
+- Divisions plus grandes (CM2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-cm2-division.pdf
+- Les doubles (CP-CE1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-doubles.pdf
+- Dizaines et unités (CP-CE1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-dizaines-unites.pdf
+- Compter jusqu’à 10 avec deux dés (Grande section) : https://lespetitsnumeros.fr/pdf/coloriage-magique-jusqu-a-10.pdf
+- Les formes géométriques (Maternelle (MS-GS)) : https://lespetitsnumeros.fr/pdf/coloriage-magique-formes.pdf
+- Les syllabes (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-syllabes.pdf
+- Les sons (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-sons.pdf
+- Les voyelles (GS-CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-voyelles.pdf
+- La nature des mots (CE2-CM1) : https://lespetitsnumeros.fr/pdf/coloriage-magique-nature-des-mots.pdf
+- Les jours de la semaine (CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-jours-de-la-semaine.pdf
+- Majuscules et minuscules (GS-CP) : https://lespetitsnumeros.fr/pdf/coloriage-magique-majuscules-minuscules.pdf
+- Coloriage magique en anglais (CP-CM2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-anglais.pdf
+- Coloriage magique en espagnol (CE1-CM2) : https://lespetitsnumeros.fr/pdf/coloriage-magique-espagnol.pdf
+- Le dinosaure en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-dinosaure.pdf
+- La licorne en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-licorne.pdf
+- La voiture en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-voiture.pdf
+- Le bateau en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-bateau.pdf
+- Le papillon en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-papillon.pdf
+- Le poisson en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-poisson.pdf
+- Le chat en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-chat.pdf
+- La fusée en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-fusee.pdf
+- La citrouille en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-automne.pdf
+- Le hibou en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-hibou.pdf
+- Le bonhomme de neige et la maison en 3 niveaux (De 4 à 8 ans) : https://lespetitsnumeros.fr/pdf/coloriage-magique-hiver.pdf
 
 ## Infos pratiques
 - Les crayons ne sont pas fournis : chaque numéro correspond à une couleur courante, indiquée en bas de chaque page.
@@ -42,6 +72,12 @@
 - [Coloriage par numéros 6-8 ans](https://lespetitsnumeros.fr/coloriage-par-numeros-6-8-ans/)
 - [Coloriages par numéros gratuits](https://lespetitsnumeros.fr/coloriages-par-numeros-gratuits/)
 - [Coloriage magique de Noël](https://lespetitsnumeros.fr/coloriage-magique-noel/)
+- [Coloriage magique petite section](https://lespetitsnumeros.fr/coloriage-magique-petite-section/)
+- [Coloriage magique moyenne section](https://lespetitsnumeros.fr/coloriage-magique-moyenne-section/)
+- [Coloriage magique grande section](https://lespetitsnumeros.fr/coloriage-magique-grande-section/)
+- [Coloriage magique : comment ça marche](https://lespetitsnumeros.fr/coloriage-magique-comment-ca-marche/)
+- [Activité calme sans écran](https://lespetitsnumeros.fr/activite-calme-sans-ecran/)
+- [Photo en coloriage par numéros (outil gratuit)](https://lespetitsnumeros.fr/photo-en-coloriage-par-numeros/)
 - [Coloriage magique CP](https://lespetitsnumeros.fr/coloriage-magique-cp/)
 - [Coloriage magique CE1](https://lespetitsnumeros.fr/coloriage-magique-ce1/)
 - [Coloriage magique CE2](https://lespetitsnumeros.fr/coloriage-magique-ce2/)
@@ -52,10 +88,45 @@
 - [Coloriage magique lettres](https://lespetitsnumeros.fr/coloriage-magique-lettres/)
 - [Coloriage magique maternelle](https://lespetitsnumeros.fr/coloriage-magique-maternelle/)
 - [Coloriage magique à imprimer](https://lespetitsnumeros.fr/coloriage-magique-a-imprimer/)
-- [Coloriage magique petite section](https://lespetitsnumeros.fr/coloriage-magique-petite-section/)
-- [Coloriage magique moyenne section](https://lespetitsnumeros.fr/coloriage-magique-moyenne-section/)
-- [Coloriage magique grande section](https://lespetitsnumeros.fr/coloriage-magique-grande-section/)
-- [Coloriage magique : comment ça marche](https://lespetitsnumeros.fr/coloriage-magique-comment-ca-marche/)
-- [Activité calme sans écran](https://lespetitsnumeros.fr/activite-calme-sans-ecran/)
-- [Photo en coloriage par numéros (outil gratuit)](https://lespetitsnumeros.fr/photo-en-coloriage-par-numeros/)
+- [Table de 2](https://lespetitsnumeros.fr/coloriage-magique-table-de-2/)
+- [Table de 3](https://lespetitsnumeros.fr/coloriage-magique-table-de-3/)
+- [Table de 4](https://lespetitsnumeros.fr/coloriage-magique-table-de-4/)
+- [Table de 5](https://lespetitsnumeros.fr/coloriage-magique-table-de-5/)
+- [Table de 6](https://lespetitsnumeros.fr/coloriage-magique-table-de-6/)
+- [Table de 7](https://lespetitsnumeros.fr/coloriage-magique-table-de-7/)
+- [Table de 8](https://lespetitsnumeros.fr/coloriage-magique-table-de-8/)
+- [Table de 9](https://lespetitsnumeros.fr/coloriage-magique-table-de-9/)
+- [Coloriage magique CM1](https://lespetitsnumeros.fr/coloriage-magique-cm1/)
+- [Coloriage magique CM2](https://lespetitsnumeros.fr/coloriage-magique-cm2/)
+- [Coloriage magique division](https://lespetitsnumeros.fr/coloriage-magique-division/)
+- [Les doubles](https://lespetitsnumeros.fr/coloriage-magique-doubles/)
+- [Dizaines et unités](https://lespetitsnumeros.fr/coloriage-magique-dizaines-unites/)
+- [Jusqu’à 10](https://lespetitsnumeros.fr/coloriage-magique-jusqu-a-10/)
+- [Formes géométriques](https://lespetitsnumeros.fr/coloriage-magique-formes/)
+- [Syllabes](https://lespetitsnumeros.fr/coloriage-magique-syllabes/)
+- [Sons](https://lespetitsnumeros.fr/coloriage-magique-sons/)
+- [Voyelles](https://lespetitsnumeros.fr/coloriage-magique-voyelles/)
+- [Nature des mots](https://lespetitsnumeros.fr/coloriage-magique-nature-des-mots/)
+- [Jours de la semaine](https://lespetitsnumeros.fr/coloriage-magique-jours-de-la-semaine/)
+- [Majuscules et minuscules](https://lespetitsnumeros.fr/coloriage-magique-majuscules-minuscules/)
+- [Coloriage magique en anglais](https://lespetitsnumeros.fr/coloriage-magique-anglais/)
+- [Coloriage magique en espagnol](https://lespetitsnumeros.fr/coloriage-magique-espagnol/)
+- [Coloriage magique dinosaure](https://lespetitsnumeros.fr/coloriage-magique-dinosaure/)
+- [Coloriage magique licorne](https://lespetitsnumeros.fr/coloriage-magique-licorne/)
+- [Coloriage magique voiture](https://lespetitsnumeros.fr/coloriage-magique-voiture/)
+- [Coloriage magique bateau](https://lespetitsnumeros.fr/coloriage-magique-bateau/)
+- [Coloriage magique papillon](https://lespetitsnumeros.fr/coloriage-magique-papillon/)
+- [Coloriage magique poisson](https://lespetitsnumeros.fr/coloriage-magique-poisson/)
+- [Coloriage magique chat](https://lespetitsnumeros.fr/coloriage-magique-chat/)
+- [Coloriage magique fusée](https://lespetitsnumeros.fr/coloriage-magique-fusee/)
+- [Coloriage magique automne](https://lespetitsnumeros.fr/coloriage-magique-automne/)
+- [Coloriage magique hibou](https://lespetitsnumeros.fr/coloriage-magique-hibou/)
+- [Coloriage magique hiver](https://lespetitsnumeros.fr/coloriage-magique-hiver/)
+- [Maths](https://lespetitsnumeros.fr/coloriage-magique-maths/)
+- [Français](https://lespetitsnumeros.fr/coloriage-magique-francais/)
+- [Animaux](https://lespetitsnumeros.fr/coloriage-magique-animaux/)
+- [Par thème](https://lespetitsnumeros.fr/coloriage-magique-par-theme/)
+- [Plan du site](https://lespetitsnumeros.fr/plan-du-site/)
 - [Conditions générales de vente](https://lespetitsnumeros.fr/cgv.html)
+- [Mentions légales](https://lespetitsnumeros.fr/mentions-legales.html)
+- [Confidentialité](https://lespetitsnumeros.fr/confidentialite.html)
